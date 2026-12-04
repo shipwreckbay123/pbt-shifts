@@ -153,6 +153,7 @@ h3{font:600 16px/1.2 var(--display);letter-spacing:.03em;text-transform:uppercas
 .chip.U{background:transparent;color:#7b5a2e;border:2px dotted #b08850;font-size:12px}
 .chip.X{background:repeating-linear-gradient(135deg,#5d6b78 0 5px,#4b5864 5px 10px);color:#fff;font-size:12px}
 .chip.plan.X{color:#5d6b78}
+.chip.W{background:#7a3fb0;color:#fff;font-size:12px}
 .chip.O{background:transparent;color:var(--muted);border:1px dashed var(--line)}
 .chip.O.six{font-size:11.5px;line-height:1;padding:1px 0;letter-spacing:.03em;color:var(--ink);border-style:solid;border-color:var(--muted);display:flex;flex-direction:column;justify-content:center;min-height:23px}
 .chip.plan{background:transparent !important;border:2px dashed currentColor}
@@ -205,7 +206,7 @@ tr.total td{font-weight:600;border-bottom:0}
 .mini .c{aspect-ratio:1;border-radius:2px;background:var(--line);border:0;padding:0}
 .mini .c.blank{background:transparent}
 .mini .c.D{background:var(--day)}.mini .c.E{background:var(--eve)}.mini .c.N{background:var(--night)}
-.mini .c.I{background:var(--irr)}.mini .c.L{background:var(--leave)}.mini .c.S{background:var(--sick)}.mini .c.A{background:var(--annual)}.mini .c.U{background:transparent;outline:1.5px dotted #b08850}.mini .c.X{background:repeating-linear-gradient(135deg,#5d6b78 0 2px,#8795a1 2px 4px)}.mini .c.O{background:transparent;outline:1px solid var(--line)}
+.mini .c.I{background:var(--irr)}.mini .c.L{background:var(--leave)}.mini .c.S{background:var(--sick)}.mini .c.A{background:var(--annual)}.mini .c.U{background:transparent;outline:1.5px dotted #b08850}.mini .c.X{background:repeating-linear-gradient(135deg,#5d6b78 0 2px,#8795a1 2px 4px)}.mini .c.O{background:transparent;outline:1px solid var(--line)}.mini .c.W{background:#7a3fb0}
 .mini .c.plan{opacity:.45}
 /* 6 and out: forced 7th day off, solid navy with a "6" */
 .mini .c.six,.legend i.six{background:var(--ink);color:var(--surface);font:800 9px/1 var(--body);display:flex;align-items:center;justify-content:center;opacity:1}
@@ -229,6 +230,7 @@ textarea{min-height:90px;font-size:12px;font-family:ui-monospace,Menlo,Consolas,
 .seg button.sL[aria-pressed="true"]{background:var(--leave);color:#fff;border-color:var(--leave)}
 .seg button.sS[aria-pressed="true"]{background:var(--sick);color:#fff;border-color:var(--sick)}
 .seg button.sA[aria-pressed="true"]{background:var(--annual);color:#fff;border-color:var(--annual)}
+.seg button.sW[aria-pressed="true"]{background:#7a3fb0;color:#fff;border-color:#7a3fb0}
 .seg button.sX[aria-pressed="true"]{background:#4b5864;color:#fff;border-color:#4b5864}
 .scrbar{font-size:12px;margin-top:14px;opacity:1!important;color:#fff}
 .scrTop{display:flex;align-items:center;gap:10px}
@@ -452,6 +454,7 @@ details.imp .btn{min-height:40px;font-size:14px}
       <span><i style="background:var(--annual)"></i>Annual leave</span>
       <span><i style="border:2px dotted #b08850"></i>Left off</span>
       <span><i style="background:repeating-linear-gradient(135deg,#5d6b78 0 3px,#8795a1 3px 6px)"></i>Scratch</span>
+      <span><i style="background:#7a3fb0"></i>Workers comp</span>
       <span><i style="border:2px dashed var(--muted)"></i>Planned (dashed)</span>
       <span><span class="hb hb-PH"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.1 6.4 20l1.1-6.2-4.6-4.4 6.3-.9z"/></svg></span>Public holiday</span>
       <span><span class="hb hb-CPD"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.3"/><path d="M12 7.3V20.5M7.5 11h9M4 13.5c.6 4.3 4 7 8 7s7.4-2.7 8-7"/></svg></span>Closed port day</span>
@@ -511,6 +514,7 @@ details.imp .btn{min-height:40px;font-size:14px}
         <div>Extra hours (extensions or early starts) are ×2 Mon–Sat and ×2.5 Sunday. On a public holiday or closed port day, extra hours use the holiday rate. That last part is my best reading of the agreement, so check it against your payslip.</div>
         <div>Six in a row: you can't work more than six shifts in a row, sick days included (Part B 1.11.1). After six, the next day is set to Off automatically. If you put a shift there yourself, it's kept and you get a warning.</div>
         <div>Scratches: up to 27 scratched shifts per 28-day period (two pay fortnights). Go over 27 and the VSE minimum salary doesn't apply for that period (18.1.3, 18.3.1). Scratch days aren't paid.</div>
+        <div>Workers comp days: your weekly payment is 95% of your PIAWE for the first 13 weeks after the injury, then 80%, but never more than the weekly cap. That weekly amount is split across the shifts you'd normally work in a week (Setup → Workers comp). Only that many comp days are paid in each Monday–Sunday week, so marking a whole week pays one full weekly payment. Comp days are taxed like wages, and super isn't added to them.</div>
         <div>A sick day (personal/carer's leave) pays 7 hours at the leave rate ($55.50 an hour, $388.51 a day since Feb 2026), the same as your payslips show.</div>
         <div>Meal allowance is added automatically where your payslips show it: shifts paid at the Sunday rate, shifts with an extension, and holidays worked. You can untick it on any shift.</div>
         <div>Holidays (Part B 1.21.4): a closed port day covers its day, evening and the night starting that evening. A public holiday covers the night starting the evening before, then the day and evening. The night starting on the holiday evening is a normal shift.</div>
@@ -547,6 +551,7 @@ details.imp .btn{min-height:40px;font-size:14px}
       <span><i class="six">6</i>6 and out</span>
       <span><i style="border:2px dotted #b08850"></i>Left off</span>
       <span><i style="background:repeating-linear-gradient(135deg,#5d6b78 0 3px,#8795a1 3px 6px)"></i>Scratch</span>
+      <span><i style="background:#7a3fb0"></i>Workers comp</span>
       <span><i style="box-shadow:inset 0 0 0 2px var(--ph)"></i>Public holiday</span>
       <span><i style="box-shadow:inset 0 0 0 2px var(--cpd)"></i>Closed port day</span>
       <span><i style="box-shadow:inset 0 -3px 0 var(--sch-line);background:var(--line)"></i>School holidays</span>
@@ -699,6 +704,18 @@ details.imp .btn{min-height:40px;font-size:14px}
       <div class="list" id="jobGradeList"></div>
     </div>
 
+    <h2>Workers comp</h2>
+    <div class="card stack">
+      <div id="compSum"></div>
+      <div class="field"><label for="setCompPiawe">PIAWE (pre-injury average weekly earnings)</label><input type="number" id="setCompPiawe" step="0.01" min="0" inputmode="decimal">
+        <div class="small muted">From your Allianz letter of 20 Nov 2026: $3,370.99.</div></div>
+      <div class="field"><label for="setCompCap">Weekly cap (most they can pay)</label><input type="number" id="setCompCap" step="0.01" min="0" inputmode="decimal">
+        <div class="small muted">$2,662.10 now. It changes every 1 April.</div></div>
+      <div class="field"><label for="setCompStart">Date of injury</label><input type="date" id="setCompStart"></div>
+      <div class="field"><label for="setCompDays">Shifts you'd normally work in a week</label><input type="number" id="setCompDays" step="1" min="1" max="7" inputmode="numeric">
+        <div class="small muted">The weekly payment is split across this many shifts to give a per-shift amount.</div></div>
+    </div>
+
     <h2>Holidays</h2>
     <div class="card stack">
       <div class="small muted">NSW public holidays for 2026–27 are loaded. Good Friday, Anzac Day, Labour Day and Picnic Day (Melbourne Cup Day, the first Tuesday in November) are closed port days. Picnic Day is added for you each year.</div>
@@ -777,6 +794,7 @@ details.imp .btn{min-height:40px;font-size:14px}
         <button type="button" class="sS" data-v="S">Sick</button>
         <button type="button" class="sA" data-v="A">Annual leave</button>
         <button type="button" class="sX" data-v="X">Scratch</button>
+        <button type="button" class="sW" data-v="W">Workers comp</button>
         <button type="button" data-v="U">Left off</button>
         <button type="button" data-v="O">Off</button>
       </div>
@@ -848,7 +866,7 @@ const SHIFT_HOURS = 8;
 const hrx = (st, g) => st.wk ? st.wk[g] / 35 : st.hr[g];
 const r2 = n => Math.round(n * 100 + 1e-9) / 100;
 const SUPER_RATE = 0.12; // clause 10.5.3
-const NAMES = {D:"Day",E:"Evening",N:"Night",I:"Irregular",L:"RDO",S:"Sick",A:"Annual leave",X:"Scratch",U:"Left off",O:"Off"};
+const NAMES = {D:"Day",E:"Evening",N:"Night",I:"Irregular",L:"RDO",S:"Sick",A:"Annual leave",X:"Scratch",U:"Left off",O:"Off",W:"Workers comp"};
 const TIMES = {D:"6:00am – 2:00pm",E:"2:00pm – 10:00pm",N:"10:00pm – 6:00am"};
 // One-tap jobs. RTG is one 4-hour run per shift (Part B 1.13.2). RTG + tug and RTG + fork pay the
 // whole shift at Grade 4 (clause 11.8.2 — matches the payslips). An RTG or fork work-through while
@@ -886,7 +904,7 @@ function jobFromPay(g, sh, sg, current){
   return "";
 }
 const JOB_ALIASES = {TUG:"tug",LASH:"lash",LASHWT:"lashwt","LASH+WT":"lashwt","LASH+RTG":"lashwt",WT:"lashwt",LASHFWT:"lashfwt","LASH+FORK":"lashfwt",FWT:"lashfwt",RTGTUG:"rtgtug","RTG+TUG":"rtgtug","FORK+FORK":"fork",FORK:"fork",RTGFORK:"rtgfork","RTG+FORK":"rtgfork",BUS:"bus",HEADLASH:"headlash",HEADLASHER:"headlash",HL:"headlash",CRANE:"crane",QC:"crane",TL:"tldeck",DECK:"tldeck",TLDECK:"tldeck","TL/DECK":"tldeck",CONTROLLER:"ctrl",CTRL:"ctrl",CARGO:"cargo",CARGOCARE:"cargo",CC:"cargo",REFUEL:"refuel",REFUELLER:"refuel",REFUELER:"refuel",FUEL:"refuel"};
-const LETTER = t => t==="L" ? "RDO" : t==="X" ? "SC" : t==="A" ? "AL" : t==="U" ? "LO" : t;
+const LETTER = t => t==="L" ? "RDO" : t==="X" ? "SC" : t==="A" ? "AL" : t==="U" ? "LO" : t==="W" ? "WC" : t;
 const PANEL_SHORT = {D:"day",E:"eve",N:"ngt",I:"irr"};
 // Panel cycle: from your payslips the blocks run Tuesday to Monday, repeating
 // nights → evenings → irregular → days (nights week starting Tue 27 Oct 2026).
@@ -982,7 +1000,8 @@ function blankState(){
   return { v:2, updatedAt:0, shifts:{}, payslips:{}, hols:{...DEFAULT_HOLS},
     settings:{ v:2, grade:2, night:"start", anchor:"2026-10-26", phUnworked:true,
       bonus:null, vsePaid:149.43, leavePay:null,
-      panelStart:"2026-10-27", panelCycle:"NEID", showPanel:true, scrAnchor:"2026-10-26", yearMode:"fy" } };
+      panelStart:"2026-10-27", panelCycle:"NEID", showPanel:true, scrAnchor:"2026-10-26", yearMode:"fy",
+      compPiawe:3370.99, compCap:2662.10, compStart:"2026-11-13", compDays:5 } };
 }
 // From payslips: pay fortnights run Mon–Sun (e.g. 12 Oct – 25 Oct 2026, paid the Thursday after);
 // night shifts are dated by the day they start; meal allowance is tax-free; VSE PAID comes out before tax.
@@ -1160,6 +1179,38 @@ function leaveHr(k){ const st = step(k); return LEAVE_HR[st.from] ?? Math.round(
 // Annual leave day: 7h at the leave rate + 27.5% leave loading (Jan 2026 payslip: ANN LEAVE 70h × $53.37 + LEAVE LOAD)
 function annualDayPay(k){ const base = r2(7 * leaveHr(k)); return base + r2(base * 0.275); }
 // Sick day / self-funded RDO: 7h at the leave rate, unless you've put your own amount in Setup
+// Workers comp (NSW): 95% of PIAWE for weeks 1–13 after the injury, 80% after, capped at the weekly maximum.
+// The weekly payment is spread over the shifts you'd normally work in a week.
+function compRate(k){
+  const st = S.settings, piawe = Number(st.compPiawe) || 0; if(!piawe) return null;
+  const start = st.compStart || "2026-11-13", days = Math.max(1, Math.min(7, Math.round(Number(st.compDays) || 5)));
+  const wk = Math.max(1, Math.floor(diffDays(start, k)/7) + 1), pct = wk <= 13 ? 0.95 : 0.80, raw = piawe * pct;
+  const cap = Number(st.compCap) || 0, weekly = cap ? Math.min(raw, cap) : raw;
+  return { weekly, raw, pct, wk, days, capped: !!cap && raw > cap, per: weekly / days, piawe, start };
+}
+function compPreview(k){
+  const r = compRate(k);
+  if(!r) return `<div class="small muted">Put your PIAWE in Setup → Workers comp to see what this day pays.</div>`;
+  return `<div><div class="lbl">Workers comp day pays</div><div class="small muted num">${money(r.weekly,2)} a week ÷ ${r.days} shifts · week ${r.wk} since injury · ${r.capped ? `capped (${Math.round(r.pct*100)}% of PIAWE would be ${money(r.raw,2)})` : `${Math.round(r.pct*100)}% of PIAWE`}</div></div><div class="v num">${money(r.per,2)}</div>`;
+}
+function renderComp(){
+  const st = S.settings;
+  for(const [id,key] of [["setCompPiawe","compPiawe"],["setCompCap","compCap"],["setCompDays","compDays"],["setCompStart","compStart"]]) if(document.activeElement !== $(id)) $(id).value = st[key] ?? "";
+  const r = compRate(todayKey()), box = $("compSum");
+  if(!r){ box.innerHTML = `<div class="small muted">Add your PIAWE below to see your workers comp pay.</div>`; return; }
+  const fn = r.weekly * 2, tax = Math.round(annualTax(fn*26, fyEnd(todayKey()))/26), keep = 1 - tax/fn, normal = r.piawe / r.days;
+  const end13 = add(r.start, 13*7 - 1);
+  box.innerHTML = `<div class="lbl">Your comp pay now (week ${r.wk} since injury)</div>
+    <table class="num" style="margin-top:6px">
+      <tr><td>Each week</td><td class="r">${money(r.weekly,2)}</td></tr>
+      <tr><td><b>Each shift</b><div class="small muted">weekly ÷ ${r.days}</div></td><td class="r"><b>${money(r.per,2)}</b></td></tr>
+      <tr><td>Each shift after tax (est.)</td><td class="r">${money(r.per*keep,2)}</td></tr>
+      <tr><td>Each fortnight</td><td class="r">${money(fn,2)}</td></tr>
+      <tr><td>Each fortnight after tax (est.)</td><td class="r">${money(fn - tax,2)}</td></tr>
+      <tr><td>Your normal average shift<div class="small muted">PIAWE ÷ ${r.days}</div></td><td class="r">${money(normal,2)}</td></tr>
+      <tr class="total"><td>Down per shift</td><td class="r" style="color:var(--ph)">${money(normal - r.per,2)}</td></tr></table>
+    <div class="small muted" style="margin-top:6px">${r.capped ? `You're on the weekly cap: ${Math.round(r.pct*100)}% of your PIAWE would be ${money(r.raw,2)}, but the most they can pay is ${money(r.weekly,2)}.` : `${Math.round(r.pct*100)}% of your PIAWE.`} 95% runs to ${nice(end13)} ${end13.slice(0,4)}, then 80% (${money(r.piawe*0.8,2)}), which is still over the cap. Tax is a rough guide on comp pay alone. Mark days as Workers comp on the calendar and they're counted on the Pay tab.</div>`;
+}
 function sickDayPay(k){ const own = S.settings.leavePay; return own != null && own !== "" ? Number(own)||0 : r2(7 * leaveHr(k)); }
 // EBA 30.5: a VSE who doesn't work a public holiday or closed port day is paid 8 hours at the Grade 2 rate.
 // sh = the day's entry (or a draft from the day sheet). Returns {hol, amt} or null.
@@ -1173,7 +1224,7 @@ function holUnworked(k, sh){
   return covered ? null : { hol, amt: r2(SHIFT_HOURS * hrx(step(k), 2)) };
 }
 function periodPay(from, to, includePlanned){ // inclusive range of days
-  const rows = []; let gross=0, meals=0, leave=0, sick=0, annual=0, planned=0, plannedGross=0, plannedMeals=0;
+  const rows = []; let gross=0, meals=0, leave=0, sick=0, annual=0, comp=0, planned=0, plannedGross=0, plannedMeals=0;
   for(let k=from; k<=to; k=add(k,1)){
     const sh = S.shifts[k];
     const c = calcShift(k, sh);
@@ -1187,16 +1238,21 @@ function periodPay(from, to, includePlanned){ // inclusive range of days
     if(sh && sh.type==="A" && !sh.nopay && !holUnworked(k, sh)){ // annual leave: 7h at the leave rate + 27.5% loading (22.5.2, as paid on payslips)
       const amt = annualDayPay(k); rows.push({k, annPay:true, sh, c:{gross:amt}}); annual += amt;
     }
+    if(sh && sh.type==="W"){ // workers comp: weekly payment ÷ normal shifts a week, up to that many days per Mon–Sun week
+      const r = compRate(k);
+      if(r){ let n = 0; for(let d = monday(k); d < k; d = add(d,1)){ const s2 = S.shifts[d]; if(s2 && s2.type === "W") n++; }
+        if(n < r.days){ const amt = r2(r.per); rows.push({k, compPay:true, sh, r, c:{gross:amt}}); comp += amt; } }
+    }
     if(sh && sh.type==="L" && sh.paid !== false){ // VSE self-funded leave day (7h at $55.50 on payslips)
       const amt = sickDayPay(k);
       if(amt){ rows.push({k, leavePay:true, sh, c:{gross:amt}}); leave += amt; }
     }
     // unworked public holiday / CPD payment (VSE): 8h x Grade 2. Past and future days alike;
     // a shift logged on the holiday (worked or planned) replaces it.
-    const hp = holUnworked(k, sh);
+    const hp = sh && sh.type==="W" ? null : holUnworked(k, sh);
     if(hp){ rows.push({k, holPay:true, hol:hp.hol, c:{gross:hp.amt}}); gross += hp.amt; }
   }
-  return finishPeriod(from, to, {rows, gross, meals, leave, sick, annual, planned, plannedGross, plannedMeals});
+  return finishPeriod(from, to, {rows, gross, meals, leave, sick, annual, comp, planned, plannedGross, plannedMeals});
 }
 // Bonus guide for pays with no payslip and no typed-in bonus: your own figure from Setup if you put one in,
 // otherwise the average bonus over your imported payslips plus the real bonuses you typed in on the Pay tab
@@ -1227,11 +1283,11 @@ function finishPeriod(from, to, p){
   const own = (S.bonuses||{})[from];          // bonus you typed in on the Pay tab for this fortnight
   const bonus = slip ? Number(slip.bonus)||0 : own != null ? Number(own)||0 : bonusGuide().amt;
   const vsePaid = slip ? Number(slip.vsePaid)||0 : Number(S.settings.vsePaid)||0;
-  const earned = p.gross + p.leave + (p.sick||0) + (p.annual||0); // leave counts toward the minimum (28 Sep–11 Oct payslip)
+  const earned = p.gross + p.leave + (p.sick||0) + (p.annual||0) + (p.comp||0); // leave counts toward the minimum (28 Sep–11 Oct payslip)
   const paid = Math.max(earned, minF) + bonus;
   const taxable = Math.max(0, paid - p.meals - vsePaid);
   const tax = Math.round(annualTax(taxable*26, fyEnd(to))/26);
-  const superAmt = (paid - p.leave) * SUPER_RATE;
+  const superAmt = Math.max(0, paid - p.leave - (p.comp||0)) * SUPER_RATE;
   return { ...p, overScr, minF, bonus, vsePaid, topUp: Math.max(0, minF-earned), paid, taxable, tax, net: paid - tax - vsePaid, superAmt };
 }
 
@@ -1389,7 +1445,7 @@ function renderSummary(){
   renderScrBar();
   const f = fortnightStart(todayKey());
   const p = periodPay(f, add(f,13), false);
-  const shiftsWorked = p.rows.filter(r=>!r.holPay && !r.leavePay && !r.sickPay && !r.annPay).length;
+  const shiftsWorked = p.rows.filter(r=>!r.holPay && !r.leavePay && !r.sickPay && !r.annPay && !r.compPay).length;
   $("summary").innerHTML = `
     <div class="big"><div class="k">Take-home est.</div><div class="v num">${money(p.net)}</div></div>
     <div><div class="k">Gross</div><div class="v num">${money(p.paid)}</div></div>
@@ -1508,7 +1564,7 @@ function renderPay(){
     <div class="card kpi"><div class="k">Tax (est.)</div><div class="v num">${money(p.tax,2)}</div></div>
     <div class="card kpi"><div class="k">Super (12%)</div><div class="v num">${money(p.superAmt,2)}</div></div>
     <div class="card kpi"><div class="k">Shifts + allowances</div><div class="v num">${money(p.gross,2)}</div></div>
-    ${bonusCard(p)}`;
+    ${bonusCard(p)}${p.comp ? `<div class="card kpi"><div class="k">Workers comp</div><div class="v num">${money(p.comp,2)}</div></div>` : ""}`;
   const slip = (S.payslips||{})[curF];
   let note = slip ? `<div class="card" style="margin-bottom:10px"><div class="lbl">Your payslip${slip.payDate?` (paid ${nice(slip.payDate)})`:""}</div>
     <table class="num" style="margin-top:6px"><tr><th></th><th class="r">Payslip</th><th class="r">App</th></tr>
@@ -1536,7 +1592,7 @@ function renderPay(){
   for(let w=0; w<2; w++){
     const a = add(curF,w*7), b = add(a,6); let s=0,h=0,g=0;
     for(let k=a;k<=b;k=add(k,1)){ const sh=S.shifts[k]; const c=calcShift(k,sh); if(c && sh.status==="worked"){ s++; h+=SHIFT_HOURS+c.exH; g+=c.gross; } }
-    p.rows.filter(r=>(r.holPay||r.leavePay||r.sickPay||r.annPay) && r.k>=a && r.k<=b).forEach(r=>{ g+=r.c.gross; });
+    p.rows.filter(r=>(r.holPay||r.leavePay||r.sickPay||r.annPay||r.compPay) && r.k>=a && r.k<=b).forEach(r=>{ g+=r.c.gross; });
     totS+=s; totH+=h; totG+=g;
     wt += `<tr><td>${nice(a)}</td><td class="r">${s}</td><td class="r">${h}</td><td class="r">${money(g,2)}</td></tr>`;
   }
@@ -1547,6 +1603,7 @@ function renderPay(){
   const rows = pp.rows;
   $("payList").innerHTML = rows.length ? rows.map(r => {
     if(r.holPay) return `<div class="li"><div class="tag chip O" style="color:var(--${r.hol==="CPD"?"cpd":"ph"});border-color:var(--${r.hol==="CPD"?"cpd":"ph"})">${holBadge(r.hol)}</div><div><div class="t">${nice(r.k)}</div><div class="s">${r.hol==="CPD"?"Closed port day":"Public holiday"} not worked · 8h × Grade 2</div></div><div class="amt num">${money(r.c.gross,2)}</div></div>`;
+    if(r.compPay) return `<button class="li" data-k="${r.k}" style="background:none;border:0;border-bottom:1px solid var(--line);text-align:left;width:100%"><div class="tag chip W">WC</div><div><div class="t">${nice(r.k)} · Workers comp</div><div class="s num">${money(r.r.weekly,2)} a week ÷ ${r.r.days} · week ${r.r.wk} since injury</div></div><div class="amt num">${money(r.c.gross,2)}</div></button>`;
     if(r.annPay) return `<button class="li" data-k="${r.k}" style="background:none;border:0;border-bottom:1px solid var(--line);text-align:left;width:100%"><div class="tag chip A">AL</div><div><div class="t">${nice(r.k)} · Annual leave</div><div class="s">1/5 of weekly VSE minimum + 27.5% loading</div></div><div class="amt num">${money(r.c.gross,2)}</div></button>`;
     if(r.sickPay) return `<button class="li" data-k="${r.k}" style="background:none;border:0;border-bottom:1px solid var(--line);text-align:left;width:100%"><div class="tag chip S">S</div><div><div class="t">${nice(r.k)} · Sick</div><div class="s">Personal leave · 7h × $55.50</div></div><div class="amt num">${money(r.c.gross,2)}</div></button>`;
     if(r.leavePay) return `<div class="li"><div class="tag chip L">R</div><div><div class="t">${nice(r.k)} · RDO</div><div class="s">Self-funded RDO (VSE LVE PD, 7h)</div></div><div class="amt num">${money(r.c.gross,2)}</div></div>`;
@@ -1593,7 +1650,7 @@ function fyMoney(fyE){
     const payDay = add(f,17); if(payDay < start || f > today) continue;
     const sl = (S.payslips||{})[f];
     if(sl){ t.gross += sl.gross||0; t.tax += sl.tax||0; t.sup += sl.super||0; t.n++; t.slips++; continue; }
-    let logged = false; for(let x = f; x <= add(f,13) && !logged; x = add(x,1)){ const s2 = S.shifts[x]; logged = !!s2 && "DEN".includes(s2.type) && s2.status === "worked"; }
+    let logged = false; for(let x = f; x <= add(f,13) && !logged; x = add(x,1)){ const s2 = S.shifts[x]; logged = !!s2 && "DENW".includes(s2.type) && s2.status === "worked"; }
     if(!logged) continue;                       // nothing entered for that fortnight
     const q = periodPay(f, add(f,13), false);
     t.gross += q.paid; t.tax += q.tax; t.sup += q.superAmt; t.n++;
@@ -1610,7 +1667,7 @@ function fyForecast(fyE){
     if(add(f,17) < start) continue;
     const sl = (S.payslips||{})[f], done = add(f,13) < today;
     if(sl && sl.gross){ pays.push({f, kind:"slip", gross:sl.gross, tax:sl.tax||0, taxable: Math.max(0,(sl.gross||0)-(sl.meal||0)-(sl.vsePaid||0)), sup: sl.super||0}); continue; }
-    let logged = false; for(let x = f; x <= add(f,13) && !logged; x = add(x,1)){ const s2 = S.shifts[x]; logged = !!s2 && s2.status === "worked" && "DENSLA".includes(s2.type); }
+    let logged = false; for(let x = f; x <= add(f,13) && !logged; x = add(x,1)){ const s2 = S.shifts[x]; logged = !!s2 && s2.status === "worked" && "DENSLAW".includes(s2.type); }
     if(done && logged){ const q = periodPay(f, add(f,13), false); pays.push({f, kind:"app", gross:q.paid, tax:q.tax, taxable:q.taxable, sup:q.superAmt}); continue; }
     pays.push({f, kind: done ? "missing" : "future"});
   }
@@ -1791,7 +1848,7 @@ function renderYear(){
   renderUpgrades();
   $("yTitle").textContent = yearLabel();
   document.querySelectorAll("#yMode button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === (S.settings.yearMode || "fy"))));
-  const counts = {D:[0,0],E:[0,0],N:[0,0],I:[0,0],L:[0,0],S:[0,0],A:[0,0],X:[0,0],U:[0,0]};
+  const counts = {D:[0,0],E:[0,0],N:[0,0],I:[0,0],L:[0,0],S:[0,0],A:[0,0],X:[0,0],U:[0,0],W:[0,0]};
   let html = "";
   for(const [yy, m] of yearMonths()){
     const first = `${yy}-${pad(m)}-01`;
@@ -1808,7 +1865,7 @@ function renderYear(){
   }
   $("yearGrid").innerHTML = html;
   $("yearCounts").innerHTML = `<tr><th>${yearLabel()}</th><th class="r">Worked</th><th class="r">Planned</th></tr>` +
-    ["D","E","N","L","S","A","X","U"].map(t=>`<tr><td><span class="chip ${t}" style="display:inline-block;min-width:22px;padding:0 3px;box-sizing:border-box;border-radius:5px;text-align:center;margin-right:6px">${LETTER(t)}</span>${NAMES[t]}</td><td class="r">${counts[t][0]}</td><td class="r">${counts[t][1]}</td></tr>`).join("");
+    ["D","E","N","L","S","A","X","U","W"].map(t=>`<tr><td><span class="chip ${t}" style="display:inline-block;min-width:22px;padding:0 3px;box-sizing:border-box;border-radius:5px;text-align:center;margin-right:6px">${LETTER(t)}</span>${NAMES[t]}</td><td class="r">${counts[t][0]}</td><td class="r">${counts[t][1]}</td></tr>`).join("");
   const fyBox = $("yearMoney");
   if(S.settings.yearMode === "cal"){ fyBox.hidden = true; return; }
   const t = fyMoney(curYear);
@@ -2147,6 +2204,7 @@ function renderSetup(){
   $("setShowPanel").checked = !!S.settings.showPanel;
   $("panelBtns").innerHTML = [1,2,3,4].map(p => `<button type="button" data-panel="${p}" aria-pressed="${S.settings.panel===p}">${p}<small>${PANEL_WEEK_NAME[panelThisWeek(p)]}</small></button>`).join("");
   $("setShowSchool").checked = S.settings.showSchool !== false;
+  renderComp();
   $("setScrAnchor").value = S.settings.scrAnchor || S.settings.anchor;
   $("setPanelStart").value = S.settings.panelStart || "";
   if(document.activeElement !== $("setPanelCycle")) $("setPanelCycle").value = S.settings.panelCycle || "";
@@ -2320,14 +2378,15 @@ function syncSheet(){
   $("spVal").textContent = (draft.splitH||0) + "h";
   document.querySelectorAll("#shJob button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.job === draft.job)));
   $("shExGrade").hidden = !draft.ext;
-  $("shSub").textContent = draft.type && TIMES[draft.type] ? timesFor(sheetDay, draft.type) + holNote(sheetDay, draft.type) : (draft.type==="I" ? "You'll find out the day before. Change it once you're allocated." : draft.type==="L" ? "Self-funded RDO you booked. Paid as VSE LVE PD from your VSE PAID bank." : draft.type==="S" ? "Personal/carer's leave. Uses 7 hours of your sick leave balance." : draft.type==="X" ? "Scratched in Microster. Not paid, and doesn't count toward six in a row." : draft.type==="A" ? "Annual leave. Uses 7 hours of your annual leave balance." : draft.type==="U" ? "You were available but not given a shift. Not paid; counts toward your minimum salary check." : "Pick a shift");
+  $("shSub").textContent = draft.type && TIMES[draft.type] ? timesFor(sheetDay, draft.type) + holNote(sheetDay, draft.type) : (draft.type==="I" ? "You'll find out the day before. Change it once you're allocated." : draft.type==="L" ? "Self-funded RDO you booked. Paid as VSE LVE PD from your VSE PAID bank." : draft.type==="S" ? "Personal/carer's leave. Uses 7 hours of your sick leave balance." : draft.type==="X" ? "Scratched in Microster. Not paid, and doesn't count toward six in a row." : draft.type==="A" ? "Annual leave. Uses 7 hours of your annual leave balance." : draft.type==="U" ? "You were available but not given a shift. Not paid; counts toward your minimum salary check." : draft.type==="W" ? "Off work on workers comp. Paid through DP World payroll from your claim." : "Pick a shift");
   $("shWx").innerHTML = wxSheetLine(sheetDay, draft.type, draft.ext);
   const dt = $("shDayType").value;
   const c = paid ? calcShift(sheetDay, {...draft, hol: dt}) : null;
   const lp = sickDayPay(sheetDay);
   renderWorth(c);
-  const hp = !paid && draft.type !== "I" && draft.type !== "L" ? holUnworked(sheetDay, {...draft, hol: dt}) : null;
-  $("shPreview").innerHTML = hp
+  const hp = !paid && draft.type !== "I" && draft.type !== "L" && draft.type !== "W" ? holUnworked(sheetDay, {...draft, hol: dt}) : null;
+  $("shPreview").innerHTML = draft.type==="W" ? compPreview(sheetDay)
+    : hp
     ? `<div><div class="lbl">${hp.hol==="CPD"?"Closed port day":"Public holiday"} not worked pays</div><div class="small muted">8 hours at the Grade 2 rate (EBA 30.5)${draft.type==="S"||draft.type==="A"?`, instead of ${draft.type==="S"?"sick":"annual leave"} pay`:""}</div></div><div class="v num">${money(hp.amt,2)}</div>`
     : draft.type==="A" && S.shifts[sheetDay] && S.shifts[sheetDay].nopay
     ? `<div class="small muted">Weekend of an annual leave week. The week is paid as 5 days (Mon–Fri), so this day isn't paid on its own.</div>`
@@ -2373,7 +2432,7 @@ function saveDraft(k, d){
   if(!d.type){ delete S.shifts[k]; return; }
   const dt = $("shDayType").value;
   const autoHol = holFor(d.type, startDate(k, d.type));
-  const out = { type:d.type, status: "OLSXAU".includes(d.type) ? "worked" : d.status, grade:Number(d.grade)||S.settings.grade, ext:d.ext||0, note:d.note||"" };
+  const out = { type:d.type, status: "OLSXAUW".includes(d.type) ? "worked" : d.status, grade:Number(d.grade)||S.settings.grade, ext:d.ext||0, note:d.note||"" };
   if(d.splitH){ out.splitH = d.splitH; out.splitGrade = Number(d.splitGrade)||2; }
   if(d.ext && d.exGrade && Number(d.exGrade)!==out.grade) out.exGrade = Number(d.exGrade);
   const prev = S.shifts[k];   // a shift from a payslip keeps the payslip's meal allowance
@@ -2510,7 +2569,7 @@ $("shWeek").onclick = () => {
   saveDraft(sheetDay, draft);
   const end = blockEnd(sheetDay); let n = 0;
   for(let k=add(sheetDay,1); k<=end; k=add(k,1)){
-    const status = "OLSXAU".includes(draft.type) ? "worked" : (k<=todayKey() ? draft.status : "planned");
+    const status = "OLSXAUW".includes(draft.type) ? "worked" : (k<=todayKey() ? draft.status : "planned");
     S.shifts[k] = { type:draft.type, status, grade:Number(draft.grade)||S.settings.grade, ext:0, note:"" };
     if(draft.job){ S.shifts[k].job = draft.job; if(draft.splitH){ S.shifts[k].splitH = draft.splitH; S.shifts[k].splitGrade = draft.splitGrade; } }
     if(draft.type==="X") S.shifts[k].scr = draft.scr || defaultScr(k); n++;
@@ -2611,6 +2670,9 @@ $("jobGradeList").onchange = e => { const id = e.target.dataset.jobg; if(!id) re
   let n = 0;   // shifts already logged with this job at the old grade move to the new one
   for(const k in S.shifts){ const sh = S.shifts[k]; if(sh.job === id && Number(sh.grade) === old){ sh.grade = g; n++; } }
   persist(); renderAll(); toast(`${j.name} is now Grade ${g}` + (n ? ` · ${n} shift${n > 1 ? "s" : ""} updated` : "")); };
+for(const [id,key] of [["setCompPiawe","compPiawe"],["setCompCap","compCap"],["setCompDays","compDays"]])
+  $(id).onchange = e => { S.settings[key] = Math.max(0, Number(e.target.value)||0); persist(); renderAll(); };
+$("setCompStart").onchange = e => { if(e.target.value){ S.settings.compStart = e.target.value; persist(); renderAll(); } };
 $("holAdd").onclick = () => { const k = $("holDate").value; if(!k){ toast("Pick a date"); return; } S.hols[k] = $("holType").value; persist(); renderAll(); toast("Holiday added"); };
 
 // fill tool
@@ -3017,7 +3079,7 @@ function showImpRows(msg){
   $("impList").innerHTML = impRows.map((r,i) => {
     const ex = S.shifts[r.k];
     const same = ex && ex.type === r.type && (r.grade === undefined || Number(ex.grade) === r.grade) && (!r.ext || ex.ext === r.ext);
-    const willDo = r.type === "CLEAR" ? (ex ? `Clears ${NAMES[ex.type]}` : "Nothing to clear") : !r.type ? "Not added (not a shift)" : same ? "Already in calendar" : ex && ex.type !== r.type ? `Replaces ${NAMES[ex.type]}` : ex ? "Updates this day" : ("LSXOAU".includes(r.type) ? "Add" : autoStatus(r.k, r.type) === "worked" ? "Add as worked" : "Add as planned");
+    const willDo = r.type === "CLEAR" ? (ex ? `Clears ${NAMES[ex.type]}` : "Nothing to clear") : !r.type ? "Not added (not a shift)" : same ? "Already in calendar" : ex && ex.type !== r.type ? `Replaces ${NAMES[ex.type]}` : ex ? "Updates this day" : ("LSXOAUW".includes(r.type) ? "Add" : autoStatus(r.k, r.type) === "worked" ? "Add as worked" : "Add as planned");
     return `<label class="li" style="grid-template-columns:auto auto 1fr;cursor:pointer">
       <input type="checkbox" data-imp="${i}" ${r.type ? "checked" : "disabled"} style="width:22px;height:22px;accent-color:var(--navy)">
       <div class="tag chip ${r.type && r.type!=="CLEAR" ? r.type : "O"}">${r.type==="CLEAR" ? "✕" : r.type ? LETTER(r.type) : "–"}</div>
@@ -3027,7 +3089,7 @@ function showImpRows(msg){
 }
 function parsePasted(text){
   const rows = [], bad = [];
-  const codes = {D:"D",E:"E",N:"N",RDO:"L",OFF:"L",SICK:"S",SIC:"S",SL:"S",PL:"S",PCL:"S",S:"S",L:"L",AL:"A",ANN:"A",ANNUAL:"A",A:"A",LEFTOFF:"U",LO:"U",U:"U",ALW:"ALW",ALWEEK:"ALW",CLEAR:"CLEAR",DELETE:"CLEAR",SCR:"X",SCRATCH:"X",X:"X"};
+  const codes = {D:"D",E:"E",N:"N",RDO:"L",OFF:"L",SICK:"S",SIC:"S",SL:"S",PL:"S",PCL:"S",S:"S",L:"L",AL:"A",ANN:"A",ANNUAL:"A",A:"A",LEFTOFF:"U",LO:"U",U:"U",ALW:"ALW",ALWEEK:"ALW",CLEAR:"CLEAR",DELETE:"CLEAR",SCR:"X",SCRATCH:"X",X:"X",WC:"W",COMP:"W",W:"W"};
   // Phones sometimes paste a list as one long line: start a new line before every date.
   const lines = String(text).replace(/[\u00a0\t,;]+/g," ").replace(/\s*(?=\b\d{4}-\d{1,2}-\d{1,2}\b)/g,"\n").split(/\r?\n+/);
   for(const raw of lines){
@@ -3068,7 +3130,7 @@ $("impApply").onclick = () => {
     if(!cb.checked) return; const r = impRows[Number(cb.dataset.imp)]; if(!r || !r.type) return;
     if(r.type === "CLEAR"){ if(S.shifts[r.k]){ delete S.shifts[r.k]; n++; } return; }
     const ex = S.shifts[r.k];
-    const status = "LSXOAU".includes(r.type) ? "worked" : (ex && ex.type === r.type && ex.status === "worked") ? "worked" : autoStatus(r.k, r.type);
+    const status = "LSXOAUW".includes(r.type) ? "worked" : (ex && ex.type === r.type && ex.status === "worked") ? "worked" : autoStatus(r.k, r.type);
     const base = ex && ex.type === r.type ? {...ex} : { type:r.type, grade:(ex && ex.grade) || S.settings.grade, ext:0, note:(ex && ex.note) || "" };
     base.status = status; delete base.auto;
     if(r.fromSlip) base.src = "slip";
